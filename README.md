@@ -1,6 +1,6 @@
 # Tic Tac Toe Web
 
-A two-player browser Tic-Tac-Toe game built with HTML, CSS and JavaScript.
+A two-player browser Tic-Tac-Toe game built with HTML.
 
 ## Run
 
